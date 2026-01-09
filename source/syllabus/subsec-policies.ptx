@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<subsection xml:id="sec-course-policies">
+  <title>Course Policies</title>
+
+  <paragraphs>
+    <title>In Class</title>
+        <p>
+          We will be working in groups to discuss, tackle and discover the concepts of the course together.  Please participate actively and enthusiastically, especially if you are struggling with something.  Take notes on anything vital, but don't try to write down everything: it's more important to track the workout your mind is getting than to wear out your wrist.
+        </p>  
+
+        <p>
+          <em>Think</em> about the definitions, theorems, and problems introduced in class.  Make sure you understand the precise statements of the definitions and theorems encountered, and try to reason through and anticipate the next few steps of each solution we work through.
+        </p>  
+
+        <p> 
+          <em>Write</em> down any new terminology or theorem introduced and record any novel, unusual, or unexpected steps in a presented solution or proof.  Also make note of any questions that come to mind---big or small---as we proceed through the day's material. <q>Why...</q> and <q>what if...</q> questions are particularly important!
+        </p>  
+        <p>
+          <em>Ask</em> questions whenever there's a disconnect between what's being presented and what you understand.  I will do my best to help get your thinking back on track or at least point you in the right direction.  Sometimes I may need to defer questions to after class or office hours.  When this happens, please know no slight is intended; be sure to jot down a quick note of the issue and any comments I provided, and then try to follow the best that you can (temporarily ignoring the point of confusion).
+        </p>
+  </paragraphs>
+
+  <paragraphs>
+    <title>Classroom Decorum</title>
+        <p>
+          A classroom as a thinking and learning environment works best when everyone is encouraged to express themselves, explore ideas and ask questions about things they they find curious or confusing.  Thus, please encourage yourselves and your classmates to express themselves, and conduct yourselves in a way where everyone feels welcome to participate.  Rude, disrespectful or bigoted language and behavior will not be tolerated in any way.
+        </p>
+  </paragraphs>
+
+  <paragraphs>
+    <title>Resources</title>
+        <p>
+          Students should utilize the following resources:
+        </p>
+        <ol>
+          <li>
+            <p>
+              <term>Student Hours:</term> Changes to student hours will be posted on Canvas.  These times vary due to meetings and other obligations, but most days should have some availability.
+            </p>
+          </li>
+          <li>
+            <p>
+              <term>Canvas:</term> Announcements and important documents will be posted on the course's Canvas site.  The student is responsible for regularly checking the site for new announcements and resources.  We will also have a discussion board in Canvas that you can use to ask questions.  If you have a question, check the discussion board to see if someone asked a similar question.  If they haven't feel free to post your question!  If someone else posts something and you can help them, share your thoughts!  If I explain something to someone else, and my answer is unclear, ask me to clarify! 
+            </p>
+          </li>
+        </ol>
+  </paragraphs>
+
+  <paragraphs>
+    <title>Attendance</title>
+
+    <p>
+      It is the student's responsibility to notify the instructor as soon as possible in the event of an absence.  If an excused absence from a test is known in advance---such as those due to official school functions or religious holidays---arrangements can be made to take the test ahead of time.  Missing a test due to an emergency will be handled on a case-by-case basis; such absences must be documented (e.g. a doctor's note in case of illness) and be reported to the instructor by the Advising Support Center (ASC) in order to be properly documented and vetted.
+    </p>
+
+    <p>
+      Students should generally plan to attend all class meetings.  However, when experiencing symptoms of illness, students should not put classmates at risk of infection by coming to class.  In this case, please send the instructor a brief email concerning the absence.  Note that documentation for absences is required only in the event that a test, quiz, or assignment deadline is missed.
+    </p>
+
+  </paragraphs>
+
+
+  <paragraphs>
+    <title>Accessibility</title>
+    <p>
+      If you have a documented disability and have anticipated barriers related to the format or requirements of this course, or presume having a disability (e.g. mental health, attention, learning, vision, hearing, physical or systemic), and are in need of accommodations for this semester, we encourage you to contact the Department of Accessibility Services (DAS) to learn more about the registration process and steps for requesting accommodations at
+      <url href="mailto:accessibility@emory.edu">accessibility@emory.edu</url>.
+    </p>
+
+    <p>
+      If you are a student that is currently registered with DAS and have not requested or received a copy of your accommodation notification letter, please notify DAS immediately at <url href="mailto:accessibility@emory.edu">accessibility@emory.edu</url>.
+    </p>
+    
+    <p>
+      Students who have accommodations in place are encouraged to coordinate with their professor during the first week of the semester, to communicate your specific needs for the course as it relates to your approved accommodations.
+    </p>
+    
+
+    <p>
+      Accommodations are not implemented until the instructor is provided an accommodation letter and discusses the accommodation plan for this course face to face with the DAS student. Accommodations may not be implemented retroactively.
+    </p>
+    <p>
+      For additional information regarding DAS, please visit the website: <url href="http://accessibility.emory.edu/students/index.html"/>.      
+    </p>
+
+
+    
+   
+  </paragraphs>
+
+
+  
+
+
+  <paragraphs>
+    <title>Honor Code</title>
+
+    <p>
+      The Honor Code of Oxford College applies to all work submitted
+for credit in this course.
+By submitting such work, you pledge that the work has been
+done in accordance with the given instructions and that you have
+not condoned any Honor Code violations in the conduct of the assignment.
+    </p>
+    <p>  
+You may always ask your instructor any question about an assignment.
+They will answer at their discretion.
+    </p>
+  </paragraphs>
+
+
+  <paragraphs>
+    <title>Electronic Resources</title>
+
+    <p>
+      The use of calculators and other electronic devices is not permitted during tests or the final exam; these devices must be stored at the front of the classroom during these assessments.
+    </p>  
+
+    <p>
+      On the other hand, they are highly recommended outside of exams. We will utilize several online calculators like Desmos, as well as computing languages Sage and R throughout this class.
+    </p>
+  </paragraphs>
+
+
+  <paragraphs>
+    <title>Title IX reporting</title>
+
+    <p>
+      Title IX Reporting: Every Emory employee who is informed about an allegation of sexual misconduct involving any student is required to notify a Title IX Coordinator either directly or through their relevant reporting structure.  However, employees who serve in a professional role in which communications are afforded confidential status under the law (e.g., medical providers, therapists, and professional and pastoral counselors) are not bound by this requirement but may, consistent with their ethical and legal obligations, be required to report limited information about incidents without revealing the identities of the individuals involved, to a Title IX Coordinator or Deputy Title IX Coordinator. All members of the Emory community are encouraged to promptly report incidents of sexual harassment and discrimination.
+    </p>
+    <p>
+      For more info, visit: <url href="http://sexualmisconductresources.emory.edu/policies/index.html" />.
+    </p>
+
+  </paragraphs>
+
+
+
+</subsection>

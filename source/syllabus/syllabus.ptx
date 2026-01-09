@@ -1,0 +1,251 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<section xml:id="syllabus" xmlns:xi="http://www.w3.org/2001/XInclude">
+  <title>Syllabus</title>
+
+  <introduction>
+    <p>
+      Welcome to Math 346!  In this class we will work together to learn the principles and applications of Linear Optimization.  I look forward to working with you all!
+
+
+    </p>
+  </introduction>
+  <!-- Include chapters -->
+  <subsection xml:id="sec-course-info">
+    <title>Course Information</title>
+
+    <p>
+      This is the syllabus for <term>Math 346</term> for Spring 2026.
+      It is a 3 credit course.
+      <dl>
+      <li>
+        <title>Instructor</title>
+
+        <p>
+          Dr. Tien Chih, Pierce 125, <url href="mailto:tien.chih@emory.edu">tien.chih@emory.edu</url>.
+        </p>
+      </li>
+
+      <li>
+        <title>Student Hours</title>
+
+        <p>
+          TBD
+        </p>
+
+        <p>
+          <alert>Important</alert>: I <em>want</em> to see you in student hours, and will happily make appointments with you outside of the regular hours.
+          Talking math with students is the best part of this job, so please feel free to drop by, whether for this course or otherwise!  There are usually snacks in the office.
+          If at any point you feel like you are struggling with the material, it is always better to come see me sooner rather than later.
+        </p>
+      </li>
+
+      <li>
+        <title>Class meets</title>
+
+        <p>
+          TuTh 1:00 - 2:15 Pierce 237.
+        </p>
+      </li>
+
+      <li>
+        <title>Course Description</title>
+
+        <p>
+          Theory of linear programming, duality, optimal flows in networks, and mathematical programming.
+          <url href="https://oxford.emory.edu/catalog/course-descriptions/mathematics.html"/>
+        </p>
+
+        
+      </li>
+
+      <li>
+        <title>Prerequisite</title>
+
+        <p>
+          Math 221 (Linear Algebra)
+        </p>
+      </li>
+
+      <li>
+        <title>Textbook and course materials</title>
+
+        <p>
+          <url href="https://linopt.tienchih.org/"><pubtitle>Linear Optimization: A Geometric Inquiry Course</pubtitle>
+          by Tien Chih. </url>
+        </p>
+      </li>
+      </dl>
+    </p>
+
+
+    <paragraphs>
+      <title>Course Overview</title>
+      <p>
+          The purpose of this course is to learn the fundamentals of linear optimization and various applications. These include the simplex method, weak and strong duality, integer programming,
+game theory, transportation methods and applications of these ideas to physical and natural sciences,
+computer science, economics and other areas.
+        </p>
+      <p>
+        This is a course taught in an <em>Inquiry Based Learning</em> style, meaning that you, the students, will be the primary drivers
+        of knowledge formation and exploration in this course.  In class, we will work collaboratively as a team to work through a sequence of
+        scaffolded activities, and through process uncover the content of the course.  Students are strongly encouraged to engage and participate
+        actively, to think deeply about the questions and activities at hand, and to collaborate with their classmates through the course.
+      </p>
+
+      
+    </paragraphs>
+  </subsection>
+
+
+  <subsection xml:id="sec-assessments">
+    <title>Assessments and Grades</title>
+
+    <tabular halign="left">
+    <row header="yes" bottom="minor" >
+      <cell>Assessment  </cell>
+      <cell>Percentage </cell>
+    </row>
+    <row>
+      <cell>Homework</cell>
+      <cell halign="right">25%</cell>
+    </row>
+    <row>
+      <cell>Exams</cell>
+      <cell halign="right">45%</cell>
+    </row>
+    <row>
+      <cell>Final Exam</cell>
+      <cell halign="right">25%</cell>
+    </row>
+    <row>
+      <cell>Project</cell>
+      <cell halign="right">5%</cell>
+    </row>
+  </tabular>
+
+  <tabular halign="center">
+    <row header="yes" bottom="medium" >
+      <cell>  </cell>
+      <cell> </cell>
+      <cell>  </cell>
+      <cell> </cell>
+      <cell>  </cell>
+      <cell> </cell>
+      <cell>  </cell>
+      <cell> </cell>
+      <cell>  </cell>
+      <cell> </cell>
+      <cell>  </cell>
+      <cell> </cell>
+    </row>
+    <row bottom="medium" >
+      <cell right="medium">A</cell>
+      <cell right="medium">A-</cell>
+      <cell right="medium">B+</cell>
+      <cell right="medium">B</cell>
+      <cell right="medium">B-</cell>
+      <cell right="medium">C+</cell>
+      <cell right="medium">C</cell>
+      <cell right="medium">C-</cell>
+      <cell right="medium">D+</cell>
+      <cell right="medium">D</cell>
+      <cell right="medium">D-</cell>
+      <cell >F</cell>
+    </row>
+    <row bottom="medium" >
+      <cell right="medium">93%</cell>
+      <cell right="medium">90%</cell>
+      <cell right="medium">87%</cell>
+      <cell right="medium">83%</cell>
+      <cell right="medium">80%</cell>
+      <cell right="medium">77%</cell>
+      <cell right="medium">73%</cell>
+      <cell right="medium">70%</cell>
+      <cell right="medium">67%</cell>
+      <cell right="medium">63%</cell>
+      <cell right="medium">60%</cell>
+      <cell >&lt; 60%</cell>
+    </row>
+  </tabular>
+
+    <p>
+    </p>
+
+
+    <paragraphs>
+      <title>Learning targets</title>
+
+      <p>
+        By the end of this course, you should be able to:
+        <ol>
+          <li>
+            Model a linear optimization problem as a system of linear inequalities with non-negativity
+constraints and identify the objective function, and identify when such a system is infeasible or
+unbounded.</li>
+          <li>Identify convex sets, prove basic facts about convex sets and utilize the convexity of a set to
+prove statements about extrema of a linear function on said set.</li>
+          <li>Describe slack variables both algebraically and geometrically, perform a simplex pivot and describe its effect on slack variables algebraically and geometrically.</li>
+          <li>State the dual problem to a linear optimization problem, utilize duality theorems such as Strong
+Duality and the Complementary Slackness Theorem to solve dual problems.</li>
+          <li>Perform sensitivity analysis of a linear optimization problem.</li>
+          <li>Apply the concepts of linear optimization to various extensions including integer programming,
+zero-sum games and transportation problems.</li>
+          <li>Utilize software to model and solve linear optimization problems of large scope.</li>
+          <li>Write mathematics clearly and cogently.</li>
+        </ol>
+      </p>
+    </paragraphs>
+
+
+    <paragraphs>
+      <title>Assessment of Learning Targets</title>
+
+      <p>
+        <term>Homework:</term> Upon completion of each Chapter, a corresponding homework set for that chapter will be assigned.  Each
+        homework set will be graded out of 2 points.  <em>2</em> means a complete and correct solution to all problems.  <em>1</em> means
+        an incomplete set and/or requiring revisions.  <em>0</em> means a very incomplete or not turned in.  Students must turn in a draft of their homework by
+        the due date.  This is to ensure students have a chance to demonstrate an improved understanding of the material, and to revisit/review
+        concepts they may have struggled with. 
+      </p>
+      <p>
+        <term>Exams:</term> Several in class exams will be given throughout the semester. Students are expected to take tests at their normal class meeting on the scheduled dates. Conflicts, problems and emergencies will be handled on an individual basis; arrangements for legitimate conflicts must be made far in advance to take a test prior to the scheduled testing time.
+      </p>
+
+
+      <p>You are expected to take tests within the scheduled times.
+Any conflicts or problems will be handled on an individual
+basis.  If you have an excuse deemed legitimate by your
+instructor, arrangements will be made for you to take
+a test <em> prior to</em> the testing time.
+      </p>
+
+      <p>
+        <term>Final Exam:</term> The final exam will draw from topics covered throughout the semester. Note that the exam
+may take place in a different location from our usual classroom; details will be provided in advance
+of the exam date.</p>
+      <p>
+        Students, including students with related accommodations from the Department of Accessibility
+Services (DAS), must follow the posted exam schedule. Students must secure the approval of the
+associate dean of academic affairs to take a final exam earlier or later than scheduled.</p>
+      <p>
+        Permission will also be granted for students scheduled to take three exams on a single calendar day
+(not three exams within a general twenty-four-hour period). Students must document their situation
+with the associate dean for academic affairs no later than April 1 in spring semester and December
+1 in fall semester.
+      </p>
+      <p>
+        <term>Project:</term> A final project modeling a  <q>real-world</q> linear optimization situation, solving using software, and presenting the solutions will be due at the end of the course. Details to follow.
+      </p>
+    </paragraphs>
+
+
+    
+
+
+    
+  </subsection>
+  <!-- Since some parts of the syllabus are used in multiple courses, the following are included as separate files that can easily be copied elsehwere. -->
+  <xi:include href="./subsec-policies.ptx" />
+  <xi:include href="./subsec-dates.ptx" />
+</section>
